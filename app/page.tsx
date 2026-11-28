@@ -62,7 +62,7 @@ export default function LoginPage() {
             </div>
 
             <p className="mt-7 text-[17px] font-normal text-[#d8d6e8]">
-              Point of Sale Platform
+              
             </p>
 
           </div>
