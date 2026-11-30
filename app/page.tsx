@@ -6,6 +6,7 @@ import Image from "next/image";
 import { Eye, EyeOff } from "lucide-react";
 import dynamic from "next/dynamic";
 import InputUser from "./components/ui/InputUser"
+import axios from "axios";
 
 import MyButton from "./components/ui/Button";
 
@@ -14,6 +15,13 @@ const ForgotPassword = dynamic(() => import("./components/ui/ForgotPassword"),
     loading: () => <p>Loading...</p>,
   }
 ); 
+
+
+const response = await axios.get(
+  "https://jsonplaceholder.typicode.com/posts/1"
+);
+
+console.log(response.data);
 
 export default function LoginPage() {
   const [showPassword, setShowPassword] = useState(false);
