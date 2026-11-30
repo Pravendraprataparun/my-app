@@ -5,7 +5,7 @@ import { useState  } from "react";
 import Image from "next/image";
 import { Eye, EyeOff } from "lucide-react";
 import dynamic from "next/dynamic";
-import InputUser from "./components/ui/InputUser";
+import InputUser from "./components/ui/InputUser"
 
 import MyButton from "./components/ui/Button";
 
