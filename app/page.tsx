@@ -138,11 +138,7 @@ export default function LoginPage() {
                                 >
                                  {showPassword ? <Eye size={16} /> : <EyeOff size={16} />}
                               </button> }
-
-                  
-
-            
-          rightElement={
+            rightElement={
             <button
                       type="button"
                       onClick={() => setShowForgotPassword(true)}
