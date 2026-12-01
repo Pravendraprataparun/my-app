@@ -38,8 +38,7 @@ export default function LoginPage() {
      const handleClick = () => {
     alert("Button clicked!");
   }; 
-
-
+ 
   return (
     <main className="min-h-screen bg-[#eef1f6] flex items-center justify-center p-5 sm:p-8">
 
