@@ -17,12 +17,6 @@ const ForgotPassword = dynamic(() => import("./components/ui/ForgotPassword"),
 ); 
 
 
-const response = await axios.get(
-  "https://jsonplaceholder.typicode.com/posts/1"
-);
-
-console.log(response.data);
-
 export default function LoginPage() {
   const [showPassword, setShowPassword] = useState(false);
   const [showForgotPassword, setShowForgotPassword] = useState(false);
